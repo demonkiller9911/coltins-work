@@ -1,0 +1,10 @@
+# Never commit private or huge stuff
+*.ess
+*.zip
+*.7z
+*.apk
+*.exe
+.env
+*password*
+*token*
+*secret*

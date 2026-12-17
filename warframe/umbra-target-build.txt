@@ -1,0 +1,96 @@
+Coltin's Full Umbra Kit - Target Build
+Designed Dec 16, 2026 on Overframe after a 28-minute Arbitration run.
+Playstyle: heavy attacks only. Life Strike heals off heavy energy waves.
+Skiajati fallback: Howl, finisher, invisible 5s, recast blade.
+
+=== FRAME: EXCALIBUR UMBRA ===
+Aura: Steel Charge
+Exilus: Power Drift (later Primed Sure Footed, login reward)
+- Umbral Intensify (10)
+- Umbral Fiber (10)
+- Umbral Vitality (10)
+- Blind Rage (10)
+- Primed Flow (10) - NOT OWNED, Baro
+- Carnis Carapace (5) - heavy kill = status immunity 2s
+- Quick Thinking (5)
+- Primed Continuity (10) - Baro
+Arcanes: Arcane Blessing, Arcane Persistence
+  Persistence caps damage at 500/sec while armor over 700.
+  Blessing +24 max health per health orb, up to +1,200.
+Archon Shards: 5x tauforged violet, melee critical damage
+  +37.5% each, doubles over 500 max energy = +375% total.
+Augment needed: Chromatic Blade (Arbiters/Suda standing)
+  Emissive blue/purple = electricity, triggers Melee Influence.
+Stats: Energy 641, Health 1,110, Duration 155%, Efficiency 45%,
+Strength 291%, Armor 1,055, EHP 5,508
+
+=== EXALTED UMBRA BLADE (heavy attack) ===
+Tennokai: Discipline's Merit (free heavy every 4 hits)
+- Primed Pressure Point (Baro)
+- Sacrificial Steel (OWNED)
+- Condition Overload (OWNED)
+- Vicious Frost
+- Amalgam Organ Shatter (Thermia Fractures)
+- Life Strike (+20% life steal on heavy, works on waves)
+- Galvanized Reflex (OWNED) - combo engine, never cut
+- Primed Fever Strike (Baro) - with Vicious Frost = Viral
+Melee Arcane: Melee Influence (needs Chromatic electricity)
+Also wanted: Killing Blow, Corrupt Charge, Healing Return
+Stats seen: Crit 81%, Crit Damage 3.7x, Status 42% pre-Chromatic
+
+=== SKIAJATI (fallback / second main) ===
+Stance: Blind Justice (bought 4p Dec 16, 2026)
+Tennokai: Discipline's Merit
+- Sacrificial Pressure (OWNED)
+- Sacrificial Steel (OWNED)
+- Condition Overload (OWNED)
+- Blood Rush (OWNED, maxed)
+- Organ Shatter (OWNED)
+- Quickening
+- Weeping Wounds (replaces Galvanized Elementalist)
+- Finishing Touch
+Melee Arcane: Melee Influence
+Overframe: https://overframe.gg/build/new/1186/skiajati/?bs=WzEsMTE4NiwzMCwxLFtbMzgyLDMsMV0sWzM0Nyw1LDFdLFszMjcsMywxXSxbMzU4LDUsMV0sWzM0NSwxMCwxXSxbMzYwLDUsMV0sWzY5MiwxMCw4XSxbNjkxLDEwLDhdLFs4NzksMywxXSxbNjM1NSwzLDBdLFs2MzUzLDUsMF1dXQ==
+Stats seen: Crit 207.2%, Crit Damage 4.0x, Status 66%,
+Attack Speed 1.75, Average Hit 7,978
+Passive: finisher = invisible 5s, nullifiers cannot strip it.
+Riven: final layer, MR 8+, crit damage / attack speed /
+harmless negative. Exalted Blade cannot take a riven.
+
+=== ROAD ===
+Days: Chromatic Blade standing, Killing Blow, Corrupt Charge,
+  Weeping Wounds, Life Strike
+Event: Amalgam Organ Shatter (Thermia Fractures)
+Baro: Primed Flow, Primed Continuity, Primed Fever Strike,
+  Primed Pressure Point
+MR gates: Praedos MR14, Kuva Bramma MR15, Kuva Tonkor MR13
+Late: Arcane Persistence, Arcane Blessing, Archon shards
+  (weekly hunts after The New War), Primed Sure Footed (login)
+Forma: lots, frame and both blades
+
+=== CORE LOOP ===
+Persistence caps incoming damage. Life Strike heavy waves
+heal to full. Nullifier kills blade, Skiajati finisher cloaks,
+recast. Immortal as long as energy holds.
+
+=== FULL LOADOUT ===
+Primary: Daikyu Prime with Amalgam Daikyu Target Acquired
+  The mod adds lifesteal to nikanas. The bow is there for
+  the mod, not to shoot. Skiajati heals on every hit.
+  Until then: Boltor (owned), Kuva Bramma at MR15 for boom.
+Secondary: Epitaph Prime, primer build, Secondary Dexterity
+  Primes enemies with status so Condition Overload multiplies.
+  Until then: Furis (owned), Kuva Nukor at MR13.
+Melee: Skiajati (above)
+Companion: Nautilus Prime (building, gifted parts) + Verglas Prime
+  Cordon groups enemies for your waves. Manifold Bond,
+  Guardian, Medi-Ray, Vacuum, Primed Regen.
+  Watch the Bond mod performance PSA, unequip Reinforced
+  Bond / Tenacious Bond until DE fixes it.
+  Alternative: Panzer Vulpaphyla, Viral Quills primes viral,
+  Hunter Recovery heals you, never stays dead.
+Heavy weapon: any archgun, Primary + Secondary Dexterity
+Focus: Naramon (combo does not decay) or Madurai (damage)
+Helminth later: Wrathful Advance over Radial Howl for red
+  crits, or Roar. Warrior's Rest augment stops Umbra
+  autonomy cancelling buffs in Operator form.
